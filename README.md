@@ -24,8 +24,9 @@ A structured, hands-on learning repository documenting my journey into **AWS Clo
 ```text
 aws-cloud-devops-labs/
 ├── README.md
-├── ci/
-│   └── ci.yml                           # GitHub Actions CI template (copy to .github/workflows/ci.yml)
+├── .github/
+│   └── workflows/
+│       └── ci.yml                       # Automated validation & Docker build check (no cloud deploy)
 ├── aws/
 │   └── s3-static-site-lab.md            # S3 bucket & static hosting exercise
 ├── diagrams/
